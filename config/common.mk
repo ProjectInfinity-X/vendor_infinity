@@ -393,6 +393,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
 
 # SystemUI
 PRODUCT_DEXPREOPT_SPEED_APPS += \
+    GameSpace \
     Settings \
     CarSystemUI \
     SystemUI
